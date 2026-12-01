@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/boston-housing-workbench",
   "source_sha": "58925577f077519b33fe7b319143e0a0302488fa",
-  "berlin_date": "2026-11-24",
-  "run_id": "45486930537",
+  "berlin_date": "2026-12-01",
+  "run_id": "46541181052",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 30
       },
-      "evidence_sha256": "5c601b533c159a1ef0cffaefb6b269b0541918356d0a9f011fe1f0540bcdf773"
+      "evidence_sha256": "c043404b1dfc89f34498d272fb3d2be259cb15e831091b743660e84f17671342"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 4
       },
-      "evidence_sha256": "77e28f06a0b1146dfa8ea0b4e3ed1753dd8d6011bc784368d6c232cc34e57cbc"
+      "evidence_sha256": "4b7e586782ef924dcefd503a7b4b5a8be1e4deef2e0fdc3a1992bd4d0f0cdff6"
     }
   ],
   "model": {
@@ -60,7 +60,7 @@
     "independent_ci_required": true
   },
   "load": {
-    "generated_at_utc": "2026-11-24T21:03:54.515946+00:00",
+    "generated_at_utc": "2026-11-30T23:59:25.794735+00:00",
     "scope": "Owned local in-process ASGI simulation; no external/public endpoints or paid providers contacted",
     "workflows": 1000,
     "configured_workers": 16,
@@ -77,10 +77,10 @@
     },
     "failed_workflows": 0,
     "failures": [],
-    "journey_p95_ms": 320.60242779999226,
-    "journey_p99_ms": 344.37561079999665,
-    "duration_seconds": 17.836140802000003,
-    "python_traced_peak_bytes": 7243165,
+    "journey_p95_ms": 200.7178494499783,
+    "journey_p99_ms": 233.2877779499347,
+    "duration_seconds": 11.003300893000073,
+    "python_traced_peak_bytes": 7243210,
     "memory_caveat": "Python traced allocations only, not process RSS or native ONNX memory",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.36",
     "python": "3.13.18",
@@ -137,8 +137,8 @@
     "response_bytes": 840
   },
   "detail": "The function already handles the case where a feature name does not exist in the object.",
-  "duration_seconds": 415.03653551499997,
-  "generated_at_utc": "2026-11-24T21:09:30.263625+00:00",
-  "published_at_utc": "2026-11-24T21:09:46.705770+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/boston-housing-workbench/actions/runs/45486930537"
+  "duration_seconds": 278.69960307900004,
+  "generated_at_utc": "2026-12-01T00:02:57.467445+00:00",
+  "published_at_utc": "2026-12-01T00:03:11.979067+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/boston-housing-workbench/actions/runs/46541181052"
 }
