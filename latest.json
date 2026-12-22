@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/boston-housing-workbench",
   "source_sha": "58925577f077519b33fe7b319143e0a0302488fa",
-  "berlin_date": "2026-12-15",
-  "run_id": "49497113007",
+  "berlin_date": "2026-12-22",
+  "run_id": "51128720172",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 30
       },
-      "evidence_sha256": "3a993fcd6c1a6c2cbe5da98876ea91a3ebd3f8a3a54006cafe78fd8d06bbdd68"
+      "evidence_sha256": "1337677ce7552771e02c032f5ddc34d891a751cc69fef01c8e53ca6cd33b7626"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 4
       },
-      "evidence_sha256": "de391a67e8228738e0c8e110975777bd9518ab9461be2316e53dde0090931a04"
+      "evidence_sha256": "e22253645ec6e2518a0074af6cf190ef5853494e5918e708b590f4c8aef6f7d0"
     }
   ],
   "model": {
@@ -60,7 +60,7 @@
     "independent_ci_required": true
   },
   "load": {
-    "generated_at_utc": "2026-12-15T08:26:43.736910+00:00",
+    "generated_at_utc": "2026-12-22T17:55:43.204795+00:00",
     "scope": "Owned local in-process ASGI simulation; no external/public endpoints or paid providers contacted",
     "workflows": 1000,
     "configured_workers": 16,
@@ -77,12 +77,12 @@
     },
     "failed_workflows": 0,
     "failures": [],
-    "journey_p95_ms": 324.11509475001094,
-    "journey_p99_ms": 355.78093603999673,
-    "duration_seconds": 17.88369769399999,
-    "python_traced_peak_bytes": 7243304,
+    "journey_p95_ms": 240.7846147000086,
+    "journey_p99_ms": 267.0955317899836,
+    "duration_seconds": 13.349860862,
+    "python_traced_peak_bytes": 7243163,
     "memory_caveat": "Python traced allocations only, not process RSS or native ONNX memory",
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.36",
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.36",
     "python": "3.13.18",
     "model_sha256": "83653257adb2324ecede66e81636ddb62b6668879db7f1bd93f988ddc035e552",
     "adversarial_checks": [
@@ -137,8 +137,8 @@
     "response_bytes": 840
   },
   "detail": "The function already handles the case where a feature name does not exist in the object.",
-  "duration_seconds": 384.082782581,
-  "generated_at_utc": "2026-12-15T08:31:48.945359+00:00",
-  "published_at_utc": "2026-12-15T08:32:06.255129+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/boston-housing-workbench/actions/runs/49497113007"
+  "duration_seconds": 283.262672199,
+  "generated_at_utc": "2026-12-22T17:59:19.574233+00:00",
+  "published_at_utc": "2026-12-22T17:59:40.826100+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/boston-housing-workbench/actions/runs/51128720172"
 }
